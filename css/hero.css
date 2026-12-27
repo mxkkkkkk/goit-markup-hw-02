@@ -22,6 +22,7 @@
 }
 
 .hero-button:hover,
+.hero-button:focus,
 .hero-button:focus-visible {
   background-color: #404bbf;
 }
